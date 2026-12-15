@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El sistema operatiu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="cap" id="top">
+    <p class="etiqueta">INFORMÀTICA · 4t ESO</p>
+    <h1>El sistema operatiu</h1>
+    <p class="intro">Què és, com s'organitza i quines són les principals famílies de Linux.</p>
+    <nav aria-label="Menú principal">
+      <a href="#definicio">Definició posicional</a>
+      <a href="#ceba">Esquema de capes</a>
+      <a href="#linux">Famílies de Linux</a>
+    </nav>
+  </header>
+  <main>
+    <section id="definicio" class="targeta">
+      <span class="numero">01</span>
+      <h2>Definició posicional del sistema operatiu</h2>
+      <p>Un <b>sistema operatiu (SO)</b> és el programari principal d'un ordinador o dispositiu electrònic. Gestiona el maquinari i proporciona serveis als programes d'aplicació. És l'intermediari entre l'usuari, les aplicacions i el maquinari.</p>
+      <h3>Funcions principals</h3>
+      <ul>
+        <li><b>Gestió de processos:</b> decideix quins programes s'executen i quan, i reparteix el temps del processador.</li>
+        <li><b>Gestió de memòria:</b> assigna i allibera memòria RAM als programes.</li>
+        <li><b>Gestió d'emmagatzematge i fitxers:</b> organitza les dades en fitxers i carpetes.</li>
+        <li><b>Gestió de dispositius:</b> controla teclat, pantalla, discs, impressores i xarxa mitjançant controladors.</li>
+        <li><b>Gestió d'usuaris i seguretat:</b> controla permisos i accessos.</li>
+        <li><b>Interfície d'usuari:</b> ofereix una línia d'ordres o un entorn gràfic amb finestres i icones.</li>
+      </ul>
+      <h3>Exemples</h3>
+      <ul class="dos-columnes">
+        <li><b>Escriptori i servidors:</b> Windows, macOS, Linux i Unix.</li>
+        <li><b>Mòbils:</b> Android i iOS.</li>
+        <li><b>Altres:</b> sistemes incrustats i sistemes de temps real (RTOS).</li>
+      </ul>
+      <div class="nota"><b>Per què és important?</b> Sense un SO, cada programa hauria de comunicar-se directament amb el maquinari. El SO simplifica aquesta tasca, permet executar diverses aplicacions alhora i facilita l'ús segur del dispositiu.</div>
+    </section>
+    <section id="ceba" class="targeta">
+      <span class="numero">02</span>
+      <h2>Esquema de capes: la ceba</h2>
+      <p>El sistema es pot representar com una ceba: cada capa utilitza els serveis de la capa que té davall i ofereix serveis a la capa superior.</p>
+      <div class="ceba" role="img" aria-label="Capes del sistema: usuari, aplicacions, serveis del sistema, nucli i maquinari">
+        <div class="capa capa-usuari">USUARI</div>
+        <div class="capa capa-apps">APLICACIONS</div>
+        <div class="capa capa-serveis">SERVEIS I EINES DEL SISTEMA</div>
+        <div class="capa capa-nucli">NUCLI (KERNEL)</div>
+        <div class="capa capa-maquinari">MAQUINARI</div>
+      </div>
+      <ol class="explicacions">
+        <li><b>Usuari:</b> persona que utilitza l'ordinador i interactua amb el sistema.</li>
+        <li><b>Aplicacions:</b> programes que resolen tasques, com un navegador, un editor de text o un joc.</li>
+        <li><b>Serveis i eines del sistema:</b> components que faciliten funcions comunes, com gestionar fitxers, iniciar programes o mostrar la interfície.</li>
+        <li><b>Nucli (kernel):</b> part central del SO; coordina processos, memòria i dispositius, i comunica el programari amb el maquinari.</li>
+        <li><b>Maquinari:</b> components físics, com el processador, la memòria RAM, el disc, la pantalla i el teclat.</li>
+      </ol>
+      <p class="peu">Esquema didàctic simplificat: l'organització real pot variar segons el sistema operatiu.</p>
+    </section>
+    <section id="linux" class="targeta">
+      <span class="numero">03</span>
+      <h2>Esquema de les famílies de Linux</h2>
+      <p>Les distribucions Linux comparteixen el nucli Linux, però poden tindre eines, gestors de paquets i objectius diferents. Sovint s'agrupen en famílies segons la seua procedència i tecnologia.</p>
+      <div class="arbre">
+        <div class="arrel">GNU/Linux</div>
+        <div class="branques">
+          <div class="familia"><h3>Debian</h3><p>Família basada en Debian i habitualment amb paquets <code>.deb</code>.</p><ul><li>Debian</li><li>Ubuntu</li><li>Linux Mint</li><li>Pop!_OS</li></ul></div>
+          <div class="familia"><h3>Red Hat</h3><p>Família relacionada amb Red Hat i paquets RPM.</p><ul><li>Red Hat Enterprise Linux</li><li>Fedora</li><li>Rocky Linux</li><li>AlmaLinux</li></ul></div>
+          <div class="familia"><h3>Arch</h3><p>Família coneguda per la flexibilitat i el model de publicació contínua.</p><ul><li>Arch Linux</li><li>Manjaro</li><li>EndeavourOS</li></ul></div>
+          <div class="familia"><h3>SUSE</h3><p>Família vinculada a openSUSE i SUSE Linux Enterprise.</p><ul><li>openSUSE Leap</li><li>openSUSE Tumbleweed</li><li>SUSE Linux Enterprise</li></ul></div>
+        </div>
+      </div>
+      <p class="peu">Classificació orientativa amb exemples coneguts. Hi ha altres distribucions i derivades.</p>
+    </section>
+  </main>
+  <footer><p>Treball d'informàtica · 4t ESO</p><a href="#top">Torna a l'inici ↑</a></footer>
+</body>
+</html>
